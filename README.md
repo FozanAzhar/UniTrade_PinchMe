@@ -2,6 +2,9 @@
 
 ### ▶ Live demo — **https://unitrade-44tt.onrender.com**
 
+<img width="1280" height="654" alt="image" src="https://github.com/user-attachments/assets/aa4f64c8-e353-49ee-b830-a9a954240992" />
+
+
 Sign in with **`admin@pinch.edu.au`** / **`admin`** and you are a verified student.
 Payments are live in Pinch test mode — card `4242 4242 4242 4242`.
 
